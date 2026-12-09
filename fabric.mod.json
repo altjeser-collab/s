@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "cobbleutil",
+  "version": "${version}",
+  "name": "CobbleUtil",
+  "environment": "client",
+  "entrypoints": { "client": ["example.cobbleutil.CobbleUtilClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "fabric-api": "*", "cobblemon": "*" }
+}
